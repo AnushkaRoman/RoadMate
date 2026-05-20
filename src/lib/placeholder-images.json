@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "car-1",
+      "description": "Maruti Swift car",
+      "imageUrl": "/maruti-suzuki-swift.jpg",
+      "imageHint": "Maruti Swift"
+    },
+    {
+      "id": "scooter-1",
+      "description": "Honda Activa 6G scooter",
+      "imageUrl": "/Honda-Activa-6G.jpg",
+      "imageHint": "Honda Activa scooter"
+    },
+    {
+      "id": "ev-1",
+      "description": "Maruti Swift car",
+      "imageUrl": "/maruti-suzuki-swift.jpg",
+      "imageHint": "Maruti Swift"
+    },
+    {
+      "id": "bike-1",
+      "description": "Honda Activa 6G scooter",
+      "imageUrl": "/Honda-Activa-6G.jpg",
+      "imageHint": "Honda Activa scooter"
+    }
+  ]
+}
