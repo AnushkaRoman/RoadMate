@@ -110,7 +110,7 @@ RoadMate is a comprehensive vehicle management platform that helps users maintai
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/AadityaHande/roadmate.git
+git clone https://github.com/AnushkaRoman/RoadMate.git
 cd roadmate
 ```
 
